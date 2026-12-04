@@ -3,33 +3,33 @@
   "slug": "tipo-cambio-interbancario-venta",
   "code": "PD04638PD",
   "desc": "Tipo de cambio interbancario venta (S/ por US$), diario",
-  "filas": 9634,
-  "ultima_fecha": "2026-12-01",
-  "ultimo_valor": "3.47207142857143"
+  "filas": 9635,
+  "ultima_fecha": "2026-12-03",
+  "ultimo_valor": "3.474"
  },
  {
   "slug": "inflacion-lima-12m",
   "code": "PN01273PM",
   "desc": "Inflacion Lima Metropolitana, variacion % 12 meses, mensual",
-  "filas": 442,
-  "ultima_fecha": "2026-10",
-  "ultimo_valor": "5.25100548299322"
+  "filas": 443,
+  "ultima_fecha": "2026-11",
+  "ultimo_valor": "6.27143253602757"
  },
  {
   "slug": "tasa-referencia-politica-monetaria",
   "code": "PD12301MD",
   "desc": "Tasa de referencia de la politica monetaria, diario",
-  "filas": 9634,
-  "ultima_fecha": "2026-12-02",
+  "filas": 9635,
+  "ultima_fecha": "2026-12-04",
   "ultimo_valor": "4.5"
  },
  {
   "slug": "reservas-internacionales-netas",
   "code": "PD04650MD",
   "desc": "Reservas internacionales netas (millones US$), diario",
-  "filas": 9634,
-  "ultima_fecha": "2026-11-27",
-  "ultimo_valor": "98868.04644408"
+  "filas": 9635,
+  "ultima_fecha": "2026-12-03",
+  "ultimo_valor": "99478.42183928"
  },
  {
   "slug": "pbi-variacion-interanual",
@@ -43,48 +43,48 @@
   "slug": "cobre-londres",
   "code": "PD04701XD",
   "desc": "Cobre, Londres (cUS$ por libra), diario",
-  "filas": 9634,
-  "ultima_fecha": "2026-12-01",
-  "ultimo_valor": "557.555746729622"
+  "filas": 9635,
+  "ultima_fecha": "2026-12-02",
+  "ultimo_valor": "557.759863298145"
  },
  {
   "slug": "oro-londres",
   "code": "PD04704XD",
   "desc": "Oro, Londres (US$ por onza troy), diario",
-  "filas": 9634,
-  "ultima_fecha": "2026-12-01",
-  "ultimo_valor": "3607.34"
+  "filas": 9635,
+  "ultima_fecha": "2026-12-02",
+  "ultimo_valor": "3658.29"
  },
  {
   "slug": "plata-harman",
   "code": "PD04702XD",
   "desc": "Plata, H. Harman (US$ por onza troy), diario",
-  "filas": 9634,
-  "ultima_fecha": "2026-12-01",
-  "ultimo_valor": "43.1421"
+  "filas": 9635,
+  "ultima_fecha": "2026-12-02",
+  "ultimo_valor": "44.5269"
  },
  {
   "slug": "zinc-londres",
   "code": "PD04703XD",
   "desc": "Zinc, Londres (cUS$ por libra), diario",
-  "filas": 9634,
-  "ultima_fecha": "2026-12-01",
-  "ultimo_valor": "168.146691547466"
+  "filas": 9635,
+  "ultima_fecha": "2026-12-02",
+  "ultimo_valor": "168.328128495454"
  },
  {
   "slug": "tipo-cambio-euro-venta",
   "code": "PD04648PD",
   "desc": "Tipo de cambio del euro, venta (S/ por euro), diario",
-  "filas": 9634,
-  "ultima_fecha": "2026-12-01",
-  "ultimo_valor": "3.822"
+  "filas": 9635,
+  "ultima_fecha": "2026-12-03",
+  "ultimo_valor": "3.964"
  },
  {
   "slug": "tasa-interbancaria-soles",
   "code": "PD04692MD",
   "desc": "Tasa de interes interbancaria en soles (%), diario",
-  "filas": 9634,
-  "ultima_fecha": "2026-12-01",
+  "filas": 9635,
+  "ultima_fecha": "2026-12-03",
   "ultimo_valor": "4.5"
  },
  {
@@ -115,65 +115,65 @@
   "slug": "ipc-indice-dic2021",
   "code": "PN38705PM",
   "desc": "IPC Lima Metropolitana, indice (Dic.2021=100), mensual. Fuente original: INEI",
-  "filas": 430,
-  "ultima_fecha": "2026-10",
-  "ultimo_valor": "121.548649"
+  "filas": 431,
+  "ultima_fecha": "2026-11",
+  "ultimo_valor": "122.863044"
  },
  {
   "slug": "ipc-var-mensual",
   "code": "PN01271PM",
   "desc": "IPC Lima Metropolitana, variacion % mensual. Fuente original: INEI",
-  "filas": 442,
-  "ultima_fecha": "2026-10",
-  "ultimo_valor": "0.571496537877728"
+  "filas": 443,
+  "ultima_fecha": "2026-11",
+  "ultimo_valor": "1.0813735988131"
  },
  {
   "slug": "ipc-var-acumulada",
   "code": "PN01272PM",
   "desc": "IPC Lima Metropolitana, variacion % acumulada en el anio. Fuente original: INEI",
-  "filas": 442,
-  "ultima_fecha": "2026-10",
-  "ultimo_valor": "4.87851796162732"
+  "filas": 443,
+  "ultima_fecha": "2026-11",
+  "ultimo_valor": "6.01264656569081"
  },
  {
   "slug": "ipc-subyacente-indice",
   "code": "PN38708PM",
   "desc": "IPC subyacente, indice (Dic.2021=100), mensual. Fuente original: INEI",
-  "filas": 418,
-  "ultima_fecha": "2026-10",
-  "ultimo_valor": "119.629679562441"
+  "filas": 419,
+  "ultima_fecha": "2026-11",
+  "ultimo_valor": "120.081333127354"
  },
  {
   "slug": "ipc-subyacente-var-12m",
   "code": "PN01279PM",
   "desc": "IPC subyacente, variacion % 12 meses. Fuente original: INEI",
-  "filas": 406,
-  "ultima_fecha": "2026-10",
-  "ultimo_valor": "3.06607114516699"
+  "filas": 407,
+  "ultima_fecha": "2026-11",
+  "ultimo_valor": "3.32219803750896"
  },
  {
   "slug": "ipc-alimentos-bebidas-var-mensual",
   "code": "PN01313PM",
   "desc": "IPC Alimentos y Bebidas, variacion % mensual. Fuente original: INEI",
-  "filas": 417,
-  "ultima_fecha": "2026-10",
-  "ultimo_valor": "1.03008812668162"
+  "filas": 418,
+  "ultima_fecha": "2026-11",
+  "ultimo_valor": "2.28550527466587"
  },
  {
   "slug": "ipm-var-12m",
   "code": "PN01287PM",
   "desc": "Indice de Precios al por Mayor, variacion % 12 meses. Fuente original: INEI",
-  "filas": 406,
-  "ultima_fecha": "2026-10",
-  "ultimo_valor": "6.32258718457255"
+  "filas": 407,
+  "ultima_fecha": "2026-11",
+  "ultimo_valor": "7.20033072795841"
  },
  {
   "slug": "ipm-var-mensual",
   "code": "PN01286PM",
   "desc": "Indice de Precios al por Mayor, variacion % mensual. Fuente original: INEI",
-  "filas": 417,
-  "ultima_fecha": "2026-10",
-  "ultimo_valor": "0.738376822991916"
+  "filas": 418,
+  "ultima_fecha": "2026-11",
+  "ultimo_valor": "0.433691652698127"
  },
  {
   "slug": "pea-lima-miles",
@@ -203,16 +203,16 @@
   "slug": "precio-diesel-indice-real",
   "code": "PN01441PM",
   "desc": "Indice real de precio de petroleo diesel (2010=100). Verificar fuente original",
-  "filas": 202,
-  "ultima_fecha": "2026-10",
-  "ultimo_valor": "139.501438714509"
+  "filas": 203,
+  "ultima_fecha": "2026-11",
+  "ultimo_valor": "135.959656316323"
  },
  {
   "slug": "tarifa-electrica-residencial-indice-real",
   "code": "PN01444PM",
   "desc": "Indice real de tarifa electrica residencial (2010=100). Verificar fuente original",
-  "filas": 202,
-  "ultima_fecha": "2026-10",
-  "ultimo_valor": "112.291494412088"
+  "filas": 203,
+  "ultima_fecha": "2026-11",
+  "ultimo_valor": "107.617607832062"
  }
 ]

@@ -3,7 +3,7 @@
   "slug": "tipo-cambio-interbancario-venta",
   "code": "PD04638PD",
   "desc": "Tipo de cambio interbancario venta (S/ por US$), diario",
-  "filas": 9637,
+  "filas": 9638,
   "ultima_fecha": "2026-12-04",
   "ultimo_valor": "3.47671428571429"
  },
@@ -19,7 +19,7 @@
   "slug": "tasa-referencia-politica-monetaria",
   "code": "PD12301MD",
   "desc": "Tasa de referencia de la politica monetaria, diario",
-  "filas": 9637,
+  "filas": 9638,
   "ultima_fecha": "2026-12-07",
   "ultimo_valor": "4.5"
  },
@@ -27,7 +27,7 @@
   "slug": "reservas-internacionales-netas",
   "code": "PD04650MD",
   "desc": "Reservas internacionales netas (millones US$), diario",
-  "filas": 9637,
+  "filas": 9638,
   "ultima_fecha": "2026-12-04",
   "ultimo_valor": "99577.49321978"
  },
@@ -43,7 +43,7 @@
   "slug": "cobre-londres",
   "code": "PD04701XD",
   "desc": "Cobre, Londres (cUS$ por libra), diario",
-  "filas": 9637,
+  "filas": 9638,
   "ultima_fecha": "2026-12-04",
   "ultimo_valor": "549.141608182734"
  },
@@ -51,7 +51,7 @@
   "slug": "oro-londres",
   "code": "PD04704XD",
   "desc": "Oro, Londres (US$ por onza troy), diario",
-  "filas": 9637,
+  "filas": 9638,
   "ultima_fecha": "2026-12-04",
   "ultimo_valor": "3794.9"
  },
@@ -59,7 +59,7 @@
   "slug": "plata-harman",
   "code": "PD04702XD",
   "desc": "Plata, H. Harman (US$ por onza troy), diario",
-  "filas": 9637,
+  "filas": 9638,
   "ultima_fecha": "2026-12-04",
   "ultimo_valor": "46.2329"
  },
@@ -67,7 +67,7 @@
   "slug": "zinc-londres",
   "code": "PD04703XD",
   "desc": "Zinc, Londres (cUS$ por libra), diario",
-  "filas": 9637,
+  "filas": 9638,
   "ultima_fecha": "2026-12-04",
   "ultimo_valor": "160.50366011349"
  },
@@ -75,7 +75,7 @@
   "slug": "tipo-cambio-euro-venta",
   "code": "PD04648PD",
   "desc": "Tipo de cambio del euro, venta (S/ por euro), diario",
-  "filas": 9637,
+  "filas": 9638,
   "ultima_fecha": "2026-12-04",
   "ultimo_valor": "3.924"
  },
@@ -83,7 +83,7 @@
   "slug": "tasa-interbancaria-soles",
   "code": "PD04692MD",
   "desc": "Tasa de interes interbancaria en soles (%), diario",
-  "filas": 9637,
+  "filas": 9638,
   "ultima_fecha": "2026-12-04",
   "ultimo_valor": "4.5"
  },

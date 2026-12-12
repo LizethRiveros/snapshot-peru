@@ -4,8 +4,8 @@
   "code": "PD04638PD",
   "desc": "Tipo de cambio interbancario venta (S/ por US$), diario",
   "filas": 9640,
-  "ultima_fecha": "2026-12-07",
-  "ultimo_valor": "3.46792857142857"
+  "ultima_fecha": "2026-12-10",
+  "ultimo_valor": "3.47642857142857"
  },
  {
   "slug": "inflacion-lima-12m",
@@ -20,7 +20,7 @@
   "code": "PD12301MD",
   "desc": "Tasa de referencia de la politica monetaria, diario",
   "filas": 9640,
-  "ultima_fecha": "2026-12-10",
+  "ultima_fecha": "2026-12-11",
   "ultimo_valor": "4.5"
  },
  {
@@ -28,8 +28,8 @@
   "code": "PD04650MD",
   "desc": "Reservas internacionales netas (millones US$), diario",
   "filas": 9640,
-  "ultima_fecha": "2026-12-07",
-  "ultimo_valor": "99530.69392723"
+  "ultima_fecha": "2026-12-10",
+  "ultimo_valor": "99763.05197208"
  },
  {
   "slug": "pbi-variacion-interanual",
@@ -76,16 +76,16 @@
   "code": "PD04648PD",
   "desc": "Tipo de cambio del euro, venta (S/ por euro), diario",
   "filas": 9640,
-  "ultima_fecha": "2026-12-07",
-  "ultimo_valor": "3.79"
+  "ultima_fecha": "2026-12-10",
+  "ultimo_valor": "3.946"
  },
  {
   "slug": "tasa-interbancaria-soles",
   "code": "PD04692MD",
   "desc": "Tasa de interes interbancaria en soles (%), diario",
   "filas": 9640,
-  "ultima_fecha": "2026-12-07",
-  "ultimo_valor": "4.51"
+  "ultima_fecha": "2026-12-10",
+  "ultimo_valor": "4.5"
  },
  {
   "slug": "desempleo-lima",
@@ -99,17 +99,17 @@
   "slug": "exportaciones-fob",
   "code": "PN38714BM",
   "desc": "Exportaciones, valor FOB (millones US$), mensual",
-  "filas": 369,
-  "ultima_fecha": "2026-09",
-  "ultimo_valor": "10274.0107017421"
+  "filas": 370,
+  "ultima_fecha": "2026-10",
+  "ultimo_valor": "10320.6955888531"
  },
  {
   "slug": "importaciones-fob",
   "code": "PN38718BM",
   "desc": "Importaciones, valor FOB (millones US$), mensual",
-  "filas": 369,
-  "ultima_fecha": "2026-09",
-  "ultimo_valor": "6325.87289065399"
+  "filas": 370,
+  "ultima_fecha": "2026-10",
+  "ultimo_valor": "6825.58042546788"
  },
  {
   "slug": "ipc-indice-dic2021",

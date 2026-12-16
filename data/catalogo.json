@@ -4,8 +4,8 @@
   "code": "PD04638PD",
   "desc": "Tipo de cambio interbancario venta (S/ por US$), diario",
   "filas": 9643,
-  "ultima_fecha": "2026-12-14",
-  "ultimo_valor": "3.47342857142857"
+  "ultima_fecha": "2026-12-15",
+  "ultimo_valor": "3.477"
  },
  {
   "slug": "inflacion-lima-12m",
@@ -44,7 +44,7 @@
   "code": "PD04701XD",
   "desc": "Cobre, Londres (cUS$ por libra), diario",
   "filas": 9643,
-  "ultima_fecha": "2026-12-14",
+  "ultima_fecha": "2026-12-15",
   "ultimo_valor": "530.521641209702"
  },
  {
@@ -52,7 +52,7 @@
   "code": "PD04704XD",
   "desc": "Oro, Londres (US$ por onza troy), diario",
   "filas": 9643,
-  "ultima_fecha": "2026-12-14",
+  "ultima_fecha": "2026-12-15",
   "ultimo_valor": "3665.16"
  },
  {
@@ -60,15 +60,15 @@
   "code": "PD04702XD",
   "desc": "Plata, H. Harman (US$ por onza troy), diario",
   "filas": 9643,
-  "ultima_fecha": "2026-12-14",
-  "ultimo_valor": "41.9304"
+  "ultima_fecha": "2026-12-15",
+  "ultimo_valor": "42.8206"
  },
  {
   "slug": "zinc-londres",
   "code": "PD04703XD",
   "desc": "Zinc, Londres (cUS$ por libra), diario",
   "filas": 9643,
-  "ultima_fecha": "2026-12-14",
+  "ultima_fecha": "2026-12-15",
   "ultimo_valor": "155.196629384854"
  },
  {
@@ -76,8 +76,8 @@
   "code": "PD04648PD",
   "desc": "Tipo de cambio del euro, venta (S/ por euro), diario",
   "filas": 9643,
-  "ultima_fecha": "2026-12-14",
-  "ultimo_valor": "3.853"
+  "ultima_fecha": "2026-12-15",
+  "ultimo_valor": "3.807"
  },
  {
   "slug": "tasa-interbancaria-soles",

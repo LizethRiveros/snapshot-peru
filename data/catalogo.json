@@ -3,7 +3,7 @@
   "slug": "tipo-cambio-interbancario-venta",
   "code": "PD04638PD",
   "desc": "Tipo de cambio interbancario venta (S/ por US$), diario",
-  "filas": 9644,
+  "filas": 9645,
   "ultima_fecha": "2026-12-16",
   "ultimo_valor": "3.47628571428571"
  },
@@ -19,7 +19,7 @@
   "slug": "tasa-referencia-politica-monetaria",
   "code": "PD12301MD",
   "desc": "Tasa de referencia de la politica monetaria, diario",
-  "filas": 9644,
+  "filas": 9645,
   "ultima_fecha": "2026-12-17",
   "ultimo_valor": "4.5"
  },
@@ -27,7 +27,7 @@
   "slug": "reservas-internacionales-netas",
   "code": "PD04650MD",
   "desc": "Reservas internacionales netas (millones US$), diario",
-  "filas": 9644,
+  "filas": 9645,
   "ultima_fecha": "2026-12-16",
   "ultimo_valor": "100672.37134187"
  },
@@ -35,47 +35,47 @@
   "slug": "pbi-variacion-interanual",
   "code": "PN01728AM",
   "desc": "PBI, variacion % interanual, mensual",
-  "filas": 381,
-  "ultima_fecha": "2026-09",
-  "ultimo_valor": "2.42898585225829"
+  "filas": 382,
+  "ultima_fecha": "2026-10",
+  "ultimo_valor": "1.58285749335984"
  },
  {
   "slug": "cobre-londres",
   "code": "PD04701XD",
   "desc": "Cobre, Londres (cUS$ por libra), diario",
-  "filas": 9644,
-  "ultima_fecha": "2026-12-15",
-  "ultimo_valor": "530.521641209702"
+  "filas": 9645,
+  "ultima_fecha": "2026-12-16",
+  "ultimo_valor": "527.84544620018"
  },
  {
   "slug": "oro-londres",
   "code": "PD04704XD",
   "desc": "Oro, Londres (US$ por onza troy), diario",
-  "filas": 9644,
-  "ultima_fecha": "2026-12-15",
-  "ultimo_valor": "3665.16"
+  "filas": 9645,
+  "ultima_fecha": "2026-12-16",
+  "ultimo_valor": "3656.8"
  },
  {
   "slug": "plata-harman",
   "code": "PD04702XD",
   "desc": "Plata, H. Harman (US$ por onza troy), diario",
-  "filas": 9644,
-  "ultima_fecha": "2026-12-15",
-  "ultimo_valor": "42.8206"
+  "filas": 9645,
+  "ultima_fecha": "2026-12-16",
+  "ultimo_valor": "42.4087"
  },
  {
   "slug": "zinc-londres",
   "code": "PD04703XD",
   "desc": "Zinc, Londres (cUS$ por libra), diario",
-  "filas": 9644,
-  "ultima_fecha": "2026-12-15",
-  "ultimo_valor": "155.196629384854"
+  "filas": 9645,
+  "ultima_fecha": "2026-12-16",
+  "ultimo_valor": "155.627542136325"
  },
  {
   "slug": "tipo-cambio-euro-venta",
   "code": "PD04648PD",
   "desc": "Tipo de cambio del euro, venta (S/ por euro), diario",
-  "filas": 9644,
+  "filas": 9645,
   "ultima_fecha": "2026-12-16",
   "ultimo_valor": "3.791"
  },
@@ -83,7 +83,7 @@
   "slug": "tasa-interbancaria-soles",
   "code": "PD04692MD",
   "desc": "Tasa de interes interbancaria en soles (%), diario",
-  "filas": 9644,
+  "filas": 9645,
   "ultima_fecha": "2026-12-16",
   "ultimo_valor": "4.5"
  },
@@ -91,9 +91,9 @@
   "slug": "desempleo-lima",
   "code": "PN38063GM",
   "desc": "Tasa de desempleo, Lima Metropolitana (%, promedio movil 3 meses), mensual",
-  "filas": 306,
-  "ultima_fecha": "2026-10",
-  "ultimo_valor": "4.35658841497016"
+  "filas": 307,
+  "ultima_fecha": "2026-11",
+  "ultimo_valor": "3.92543689320388"
  },
  {
   "slug": "exportaciones-fob",
@@ -179,25 +179,25 @@
   "slug": "pea-lima-miles",
   "code": "PN38050GM",
   "desc": "PEA Lima Metropolitana (miles de personas, promedio movil 3 meses). Fuente original: INEI",
-  "filas": 306,
-  "ultima_fecha": "2026-10",
-  "ultimo_valor": "6351.3"
+  "filas": 307,
+  "ultima_fecha": "2026-11",
+  "ultimo_valor": "6437.5"
  },
  {
   "slug": "pea-ocupada-lima-miles",
   "code": "PN38051GM",
   "desc": "PEA ocupada Lima Metropolitana (miles de personas, promedio movil 3 meses). Fuente original: INEI",
-  "filas": 306,
-  "ultima_fecha": "2026-10",
-  "ultimo_valor": "6074.6"
+  "filas": 307,
+  "ultima_fecha": "2026-11",
+  "ultimo_valor": "6184.7"
  },
  {
   "slug": "ingreso-mensual-lima",
   "code": "PN38070GM",
   "desc": "Ingreso mensual Lima Metropolitana (promedio movil 3 meses). Fuente original: INEI. Verificar unidad en BCRPData",
-  "filas": 306,
-  "ultima_fecha": "2026-10",
-  "ultimo_valor": "2322"
+  "filas": 307,
+  "ultima_fecha": "2026-11",
+  "ultimo_valor": "2328.4"
  },
  {
   "slug": "precio-diesel-indice-real",

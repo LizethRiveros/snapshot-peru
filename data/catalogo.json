@@ -4,8 +4,8 @@
   "code": "PD04638PD",
   "desc": "Tipo de cambio interbancario venta (S/ por US$), diario",
   "filas": 9645,
-  "ultima_fecha": "2026-12-16",
-  "ultimo_valor": "3.47628571428571"
+  "ultima_fecha": "2026-12-17",
+  "ultimo_valor": "3.47064285714286"
  },
  {
   "slug": "inflacion-lima-12m",
@@ -20,7 +20,7 @@
   "code": "PD12301MD",
   "desc": "Tasa de referencia de la politica monetaria, diario",
   "filas": 9645,
-  "ultima_fecha": "2026-12-17",
+  "ultima_fecha": "2026-12-18",
   "ultimo_valor": "4.5"
  },
  {
@@ -28,8 +28,8 @@
   "code": "PD04650MD",
   "desc": "Reservas internacionales netas (millones US$), diario",
   "filas": 9645,
-  "ultima_fecha": "2026-12-16",
-  "ultimo_valor": "100672.37134187"
+  "ultima_fecha": "2026-12-17",
+  "ultimo_valor": "100555.93457092"
  },
  {
   "slug": "pbi-variacion-interanual",
@@ -44,47 +44,47 @@
   "code": "PD04701XD",
   "desc": "Cobre, Londres (cUS$ por libra), diario",
   "filas": 9645,
-  "ultima_fecha": "2026-12-16",
-  "ultimo_valor": "527.84544620018"
+  "ultima_fecha": "2026-12-17",
+  "ultimo_valor": "539.434731368534"
  },
  {
   "slug": "oro-londres",
   "code": "PD04704XD",
   "desc": "Oro, Londres (US$ por onza troy), diario",
   "filas": 9645,
-  "ultima_fecha": "2026-12-16",
-  "ultimo_valor": "3656.8"
+  "ultima_fecha": "2026-12-17",
+  "ultimo_valor": "3693.33"
  },
  {
   "slug": "plata-harman",
   "code": "PD04702XD",
   "desc": "Plata, H. Harman (US$ por onza troy), diario",
   "filas": 9645,
-  "ultima_fecha": "2026-12-16",
-  "ultimo_valor": "42.4087"
+  "ultima_fecha": "2026-12-17",
+  "ultimo_valor": "43.4145"
  },
  {
   "slug": "zinc-londres",
   "code": "PD04703XD",
   "desc": "Zinc, Londres (cUS$ por libra), diario",
   "filas": 9645,
-  "ultima_fecha": "2026-12-16",
-  "ultimo_valor": "155.627542136325"
+  "ultima_fecha": "2026-12-17",
+  "ultimo_valor": "160.79849515397"
  },
  {
   "slug": "tipo-cambio-euro-venta",
   "code": "PD04648PD",
   "desc": "Tipo de cambio del euro, venta (S/ por euro), diario",
   "filas": 9645,
-  "ultima_fecha": "2026-12-16",
-  "ultimo_valor": "3.791"
+  "ultima_fecha": "2026-12-17",
+  "ultimo_valor": "3.841"
  },
  {
   "slug": "tasa-interbancaria-soles",
   "code": "PD04692MD",
   "desc": "Tasa de interes interbancaria en soles (%), diario",
   "filas": 9645,
-  "ultima_fecha": "2026-12-16",
+  "ultima_fecha": "2026-12-17",
   "ultimo_valor": "4.5"
  },
  {
